@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registrate</title>
+    </head>
+    <body>
+        <h1>¡Regístrate y únete a la comunidad!</h1>
+        <form action="#" method="post">
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="Nombre" name="Nombre">   
+            <div>
+                <label for="Apellido">Apellido: </label>
+                <input type="text" id="Apellido" name="Apellido">
+            </div>
+            <div>
+                <label for="Correo">Correo Electrónico: </label>
+                <input type="email" id="Correo" name="Correo">
+            </div>  
+            <div>
+                <label for="contraseña">Contraseña: </label>
+                <input type="password" id="contraseña" name="contraseña">
+            </div>
+            <div>
+                <label for="Confirmar">Confirmar contraseña: </label>
+                <input type="password" id="Confirmar" name="Confirmar">
+            </div>
+            <div>
+                <label for="fecha_nacimiento">Fecha de Nacimiento: </label>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+            </div>
+            <div>
+            <label>Género:</label>
+                <input type="radio" id="masculino" name="genero">
+                <label for="masculino">Masculino</label>
+                <input type="radio" id="femenino" name="genero">
+                <label for="femenino">Femenino</label>
+                <input type="radio" id="prefiero_no_decir" name="genero">
+                <label for="prefiero_no_decir">Prefiero no decir</label>
+            </div>
+            <div>
+                <input type="checkbox" id="acepto" name="acepto">
+                <label for="acepto">Suscríbete a nuestro boletín de noticias</label>
+            </div>
+            <div>
+                <label for="comentario">Una descripción de mi mismo: </label>
+                <textarea id="comentario" name="comentario" rows="4" cols="30"></textarea>
+            </div>
+            <div>
+            <label for="intereses">Selecciona tus intereses: </label>
+            <select id="intereses" name="intereses">
+                <option value="almendras">Música</option>
+                <option value="queso">Deportes</option>
+                <option value="hummus">Viajes</option>
+                <option value="coco">Tecnología</option></select>
+            </div>
+            <div>
+                <button type="submit">¡Registrarse!</button>
+            </div>  
+        </form> 
+    </body>
+</html>
